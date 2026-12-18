@@ -1,0 +1,19 @@
+{
+	"compilerOptions": {
+		"target": "ES2024",
+		"module": "preserve",
+		"moduleResolution": "bundler",
+		"strict": true,
+		"noEmit": true,
+		"declaration": true,
+		"isolatedModules": true,
+		"skipLibCheck": true,
+		"esModuleInterop": true,
+		"noUncheckedIndexedAccess": true,
+		"noImplicitOverride": true,
+		"types": ["@cloudflare/workers-types", "astro/client"]
+	},
+	"include": ["src/**/*.ts", "tests/**/*.ts"],
+	// Type-checked by tsconfig.core-runtime.json under core's settings.
+	"exclude": ["tests/sandbox/core-runtime/**"]
+}
